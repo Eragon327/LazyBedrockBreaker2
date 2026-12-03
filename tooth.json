@@ -8,7 +8,8 @@
         "description": "Description of my mod",
         "tags": [
             "platform:levilamina",
-            "type:mod"
+            "type:mod",
+            "technology"
         ]
     },
     "variants": [
